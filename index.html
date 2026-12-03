@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0d12">
+<title>Alfino Reza — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap nav-inner">
+<a class="brand" href="#">AR<span>.</span></a>
+<div class="navlinks"><a href="#about" data-i18n="navAbout">Tentang</a><a href="#skills" data-i18n="navSkills">Keahlian</a><a href="#projects" data-i18n="navProjects">Proyek</a><a href="#achievements" data-i18n="navAchievements">Prestasi</a><a href="#contact" data-i18n="navContact">Kontak</a></div>
+<div class="actions"><button class="pill" id="langBtn" aria-label="Switch language">EN</button><button class="pill" id="themeBtn" aria-label="Switch theme">◐</button></div>
+</div></nav>
+<main class="wrap">
+<header class="hero">
+<div class="reveal">
+<div class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">Siswa RPL · Aspiring Developer</span></div>
+<h1 data-i18n="heroTitle">Membangun ide,<br><em>satu baris kode.</em></h1>
+<p class="lead" data-i18n="heroLead">Halo, saya Alfino. Saya belajar membuat pengalaman digital yang sederhana, berguna, dan dirancang dengan penuh perhatian.</p>
+<div class="hero-cta"><a class="pill primary" href="#projects" data-i18n="ctaProjects">Lihat proyek ↗</a><a class="pill" href="#contact" data-i18n="ctaContact">Hubungi saya</a></div>
+</div>
+<div class="profile-wrap reveal">
+<div class="profile-card" id="profileCard">
+<img class="profile-photo" id="profilePhoto" alt="Foto profil Alfino" hidden>
+<div class="photo-placeholder"><div><strong>Alfino Reza</strong><span data-i18n="photoHint">Tambahkan foto profil</span></div></div>
+<div class="photo-edit"><label for="photoInput" data-i18n="changePhoto">＋ Ganti foto</label><input id="photoInput" type="file" accept="image/*"></div>
+</div>
+<div class="profile-note"><b>X RPL 2</b>SMK Krian 1 Sidoarjo</div>
+</div>
+</header>
+<section id="about" class="reveal">
+<div class="section-head"><div><div class="kicker" data-i18n="aboutKicker">01 / Tentang</div><h2 data-i18n="aboutTitle">Sedikit tentang saya.</h2></div><p class="section-desc" data-i18n="aboutDesc">Belajar hari ini, membangun sesuatu yang lebih baik esok hari.</p></div>
+<div class="about"><div class="about-panel"><div class="kicker" data-i18n="focus">Fokus saat ini</div><h3 data-i18n="focusTitle">Web development</h3><p data-i18n="focusDesc">Memahami dasar web dan terus mengasah kemampuan lewat proyek kecil.</p></div><div class="about-panel"><p data-i18n="aboutText">Saya adalah siswa Rekayasa Perangkat Lunak yang tertarik pada pemrograman, desain web, dan teknologi. Saya suka mencoba hal baru, memecahkan masalah, serta mengubah ide menjadi karya digital.</p><div class="skill-list"><span class="skill">Curious</span><span class="skill">Creative</span><span class="skill">Problem solving</span></div></div></div>
+</section>
+<section id="skills" class="reveal">
+<div class="section-head"><div><div class="kicker" data-i18n="skillsKicker">02 / Keahlian</div><h2 data-i18n="skillsTitle">Tools yang saya pelajari.</h2></div><p class="section-desc" data-i18n="skillsDesc">Masih berkembang — satu langkah dan satu latihan setiap hari.</p></div>
+<div class="grid">
+<div class="card"><span class="card-num">01</span><h3>HTML &amp; CSS</h3><p data-i18n="skillWeb">Membangun struktur dan tampilan halaman web.</p><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span></div></div>
+<div class="card"><span class="card-num">02</span><h3>Java</h3><p data-i18n="skillJava">Belajar dasar pemrograman berorientasi objek.</p><div class="tags"><span class="tag">OOP</span><span class="tag">Basic</span></div></div>
+<div class="card"><span class="card-num">03</span><h3>Python</h3><p data-i18n="skillPython">Mengenal logika, variabel, dan perulangan.</p><div class="tags"><span class="tag">Logic</span><span class="tag">Beginner</span></div></div>
+</div>
+</section>
+<section id="projects" class="reveal">
+<div class="section-head"><div><div class="kicker" data-i18n="projectsKicker">03 / Proyek</div><h2 data-i18n="projectsTitle">Hal yang sedang saya bangun.</h2></div><p class="section-desc" data-i18n="projectsDesc">Beberapa latihan dan karya dari proses belajar saya.</p></div>
+<div class="grid">
+<div class="card"><span class="card-num">PROJECT / 01</span><h3 data-i18n="project1">Personal Portfolio</h3><p data-i18n="project1Desc">Website untuk memperkenalkan diri, skill, dan karya.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
+<div class="card"><span class="card-num">PROJECT / 02</span><h3 data-i18n="project2">Smart Vending Machine</h3><p data-i18n="project2Desc">Simulasi mesin penjual otomatis dengan pilihan produk.</p><div class="tags"><span class="tag">Python</span><span class="tag">Logic</span></div></div>
+<div class="card"><span class="card-num">PROJECT / 03</span><h3 data-i18n="project3">Java OOP Practice</h3><p data-i18n="project3Desc">Latihan class, object, encapsulation, dan method.</p><div class="tags"><span class="tag">Java</span><span class="tag">OOP</span></div></div>
+</div>
+</section>
+<section id="achievements" class="reveal">
+<div class="section-head"><div><div class="kicker" data-i18n="achieveKicker">04 / Prestasi</div><h2 data-i18n="achieveTitle">Sertifikat saya.</h2></div><p class="section-desc" data-i18n="achieveDesc">Kumpulan sertifikat dan bukti belajar yang saya dapatkan.</p></div>
+<div class="grid" id="achievementList"></div>
+<div class="about-panel" style="margin-top:16px">
+<div class="kicker" data-i18n="addAchieve">Tambah sertifikat</div>
+<form id="achievementForm" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px">
+<input class="pill" id="achTitle" required maxlength="90" placeholder="Nama sertifikat / kursus" style="width:100%;text-align:left;border-radius:12px">
+<input class="pill" id="achYear" required maxlength="12" placeholder="Tahun" style="width:100%;text-align:left;border-radius:12px">
+<input class="pill" id="achImage" type="file" accept="image/*" required style="grid-column:1/-1;width:100%;text-align:left;border-radius:12px;padding:10px">
+<textarea class="pill" id="achDetail" maxlength="240" placeholder="Keterangan singkat (opsional)" rows="2" style="grid-column:1/-1;width:100%;text-align:left;border-radius:12px;resize:vertical"></textarea>
+<button class="pill primary" type="submit" style="justify-self:start" data-i18n="saveAchieve">＋ Simpan sertifikat</button>
+</form>
+<p style="font-size:11px;margin-top:12px;color:var(--muted)" data-i18n="achieveNote">Pilih gambar sertifikat atau screenshot dari perangkat. Data tersimpan di browser ini.</p>
+</div></section>
+<section id="contact" class="reveal">
+<div class="section-head"><div><div class="kicker" data-i18n="contactKicker">04 / Kontak</div><h2 data-i18n="contactTitle">Mari terhubung.</h2></div><p class="section-desc" data-i18n="contactDesc">Terbuka untuk belajar, berbagi ide, dan kolaborasi kecil.</p></div>
+<div class="about-panel"><p data-i18n="contactText">Punya ide atau ingin melihat proyek saya? Hubungi saya melalui email atau media sosial.</p><div class="hero-cta" style="margin-top:18px"><a class="pill primary" href="mailto:alfino@example.com" data-i18n="emailBtn">Kirim email ↗</a><a class="pill" href="#top" data-i18n="topBtn">Kembali ke atas ↑</a></div><p style="font-size:11px;margin-top:15px" data-i18n="emailNote">Ganti alamat email contoh dengan email kamu sendiri.</p></div>
+</section>
+<footer><span>© <span id="year"></span> Alfino Reza Tri F.</span><span data-i18n="footer">Dibuat dengan rasa ingin tahu dan sedikit kopi.</span></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
